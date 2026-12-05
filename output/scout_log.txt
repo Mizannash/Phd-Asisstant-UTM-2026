@@ -128,3 +128,4 @@
 [2026-12-03T19:29:45] Scout complete. No new papers found (all 8 duplicates).
 [2026-12-05T00:31:01] Scout started.
 [2026-12-05T00:31:32] Scout complete. No new papers found (all 9 duplicates).
+[2026-12-05T23:45:02] Scout skipped — already ran today.
