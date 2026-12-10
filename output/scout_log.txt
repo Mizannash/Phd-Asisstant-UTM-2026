@@ -135,3 +135,5 @@
 [2026-12-08T05:59:42] Scout complete. No new papers found (all 9 duplicates).
 [2026-12-09T03:10:15] Scout started.
 [2026-12-09T03:11:33] Scout complete. No new papers found (all 5 duplicates).
+[2026-12-10T07:19:35] Scout started.
+[2026-12-10T07:20:54] Scout complete. Found 2 new papers. Used Key 1.
